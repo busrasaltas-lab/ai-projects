@@ -1,13 +1,15 @@
 # AI Projects Portfolio
-Bu depo, **İş'te Yapay Zeka Programı** kapsamında gerçekleştirdiğim yapay zeka ve veri analitiği projelerimi içermektedir.
 
-## 💻 Projeler
-### NVIDIA – Yapay Zekaya Giriş Modülü
-* Google Colab ortamında veri ön işleme ve görselleştirme adımlarıyla makine öğrenmesi dünyasına giriş.
-* Iris ve Breast Cancer veri setleri üzerinde **Logistic Regression, Decision Tree, Random Forest ve SVM** algoritmalarının uygulanması.
-* Model performanslarının analiz edilmesi ve değerlendirilmesi.
+This repository contains the artificial intelligence and data analysis projects I completed as part of the **"AI in Business" (İş'te Yapay Zeka) Program**.
 
-## 🛠 Kullanılan Teknolojiler
-* **Diller:** Python
-* **Kütüphaneler:** Scikit-learn, Pandas, Matplotlib, Seaborn
-* **Platform:** Google Colab
+## 💻 Projects
+
+### NVIDIA – Introduction to Artificial Intelligence Module
+- Introduction to machine learning through data preprocessing and visualization in Google Colab.
+- Applied **Logistic Regression, Decision Tree, Random Forest, and SVM** algorithms on the Iris and Breast Cancer datasets.
+- Analyzed and evaluated model performance.
+
+## 🛠️ Technologies Used
+- **Languages:** Python
+- **Libraries:** Scikit-learn, Pandas, Matplotlib, Seaborn
+- **Platform:** Google Colab
